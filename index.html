@@ -197,6 +197,20 @@ footer{margin-top:48px;background:var(--navy);color:#cfe3d8}
 footer .wrap{padding:30px 18px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 footer b{color:#f3dfae}
 footer p{font-size:.92rem;max-width:620px;margin-top:6px}
+
+.prayer-card{background:linear-gradient(135deg,var(--navy),#0b5c46);color:#fff;border-radius:var(--radius);padding:20px;margin-top:22px;box-shadow:var(--shadow)}
+.prayer-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:end}
+.prayer-head h2{font-size:1.35rem}.prayer-loc{opacity:.9;font-size:.92rem}
+.prayer-next{font-weight:800;color:var(--gold-soft)}
+.prayer-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}
+.prayer-item{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 6px;text-align:center}
+.prayer-item.active{background:var(--gold);color:#241a02;border-color:var(--gold)}
+.prayer-item b{display:block;font-size:1.05rem}.prayer-item span{font-size:.82rem;opacity:.9}
+.prayer-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.prayer-tools select,.prayer-tools button{min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.35);padding:8px 12px;font:inherit}
+.prayer-tools button{background:#fff;color:#0b5c46;font-weight:800;cursor:pointer}
+.prayer-note{font-size:.82rem;opacity:.85;margin-top:10px}
+@media(max-width:640px){.prayer-grid{grid-template-columns:repeat(3,1fr)}.prayer-item:nth-child(4){grid-column:1/2}}
 </style>
 </head>
 <body>
@@ -249,6 +263,22 @@ footer p{font-size:.92rem;max-width:620px;margin-top:6px}
 </header>
 
 <main class="wrap">
+
+  <section class="prayer-card" aria-label="Widget waktu shalat">
+    <div class="prayer-head">
+      <div><p class="eyebrow" style="color:var(--gold-soft)">Waktu Shalat</p>
+      <h2 id="prayerCity">Jakarta (standar Indonesia)</h2>
+      <p class="prayer-loc" id="prayerDate"></p></div>
+      <p class="prayer-next" id="prayerNext">Menghitung…</p>
+    </div>
+    <div class="prayer-grid" id="prayerGrid"></div>
+    <div class="prayer-tools">
+      <button type="button" id="prayerLocate">📍 Pakai Lokasi Saya</button>
+      <label>Pilih kota <select id="prayerSelect" aria-label="Pilih kota manual"></select></label>
+    </div>
+    <p class="prayer-note">Metode Kemenag Indonesia (Subuh 20°, Isya 18°, Ashar Syafi'i), dihitung otomatis di perangkat pengunjung. Jadwal resmi setempat tetap jadi acuan utama.</p>
+  </section>
+
   <!-- Search -->
   <section class="search-card" aria-label="Pencarian episode">
     <div class="search-row">
@@ -604,6 +634,51 @@ document.getElementById("gotoThaharah").addEventListener("click",function(){
 
 renderList();
 renderView("root");
+</script>
+
+<script>
+(function(){
+var CITIES=[["Jakarta",-6.2088,106.8456,7],["Bandung",-6.9175,107.6191,7],["Semarang",-6.9667,110.4167,7],["Yogyakarta",-7.7956,110.3695,7],["Surabaya",-7.2575,112.7521,7],["Medan",3.5952,98.6722,7],["Palembang",-2.9761,104.7754,7],["Pontianak",-0.0263,109.3425,7],["Banjarmasin",-3.3186,114.5944,8],["Denpasar",-8.6705,115.2126,8],["Makassar",-5.1477,119.4327,8],["Jayapura",-2.5489,140.7017,9]];
+var cur={name:"Jakarta (standar Indonesia)",lat:CITIES[0][1],lng:CITIES[0][2],tz:7};
+var D=Math.PI/180;
+function fix(a,n){a%=n;return a<0?a+n:a}
+function julian(y,m,d){if(m<=2){y--;m+=12}var A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5}
+function sun(jd){var d=jd-2451545,g=fix(357.529+0.98560028*d,360),q=fix(280.459+0.98564736*d,360),L=fix(q+1.915*Math.sin(g*D)+0.020*Math.sin(2*g*D),360),e=23.439-0.00000036*d,RA=fix(Math.atan2(Math.cos(e*D)*Math.sin(L*D),Math.cos(L*D))/D,360)/15,decl=Math.asin(Math.sin(e*D)*Math.sin(L*D))/D,eqt=q/15-RA;if(eqt>12)eqt-=24;if(eqt<-12)eqt+=24;return{decl:decl,eqt:eqt}}
+function angleTime(jd,lat,angle,dir){var s=sun(jd),noon=12-s.eqt,cosH=(-Math.sin(angle*D)-Math.sin(s.decl*D)*Math.sin(lat*D))/(Math.cos(s.decl*D)*Math.cos(lat*D));cosH=Math.max(-1,Math.min(1,cosH));var H=Math.acos(cosH)/D/15;return noon+dir*H}
+function asrTime(jd,lat){var s=sun(jd),noon=12-s.eqt,alt=Math.atan(1/(1+Math.tan(Math.abs(lat-s.decl)*D)))/D,cosH=(Math.sin(alt*D)-Math.sin(s.decl*D)*Math.sin(lat*D))/(Math.cos(s.decl*D)*Math.cos(lat*D));cosH=Math.max(-1,Math.min(1,cosH));return noon+Math.acos(cosH)/D/15}
+function times(date,lat,lng,tz){var jd=julian(date.getFullYear(),date.getMonth()+1,date.getDate())-lng/360,adj=tz-lng/15;
+ var t={Subuh:angleTime(jd,lat,20,-1),Dzuhur:12-sun(jd).eqt,Ashar:asrTime(jd,lat),Maghrib:angleTime(jd,lat,0.833,1),Isya:angleTime(jd,lat,18,1)};
+ for(var k in t)t[k]+=adj;return t}
+function fmt(h){h=fix(h,24);var H=Math.floor(h),M=Math.round((h-H)*60);if(M===60){H=(H+1)%24;M=0}return String(H).padStart(2,"0")+":"+String(M).padStart(2,"0")}
+var sel=document.getElementById("prayerSelect");
+CITIES.forEach(function(c,i){var o=document.createElement("option");o.value=i;o.textContent=c[0];sel.appendChild(o)});
+function render(){
+ var now=new Date(),local=new Date(now.getTime()+(cur.tz*60+now.getTimezoneOffset())*60000);
+ var t=times(local,cur.lat,cur.lng,cur.tz),names=Object.keys(t),nowH=local.getHours()+local.getMinutes()/60+local.getSeconds()/3600;
+ var next=null;for(var i=0;i<names.length;i++){if(t[names[i]]>nowH){next={name:names[i],at:t[names[i]],day:0};break}}
+ if(!next){var tm=new Date(local);tm.setDate(tm.getDate()+1);next={name:"Subuh",at:times(tm,cur.lat,cur.lng,cur.tz).Subuh+24,day:1}}
+ var diff=Math.max(0,Math.round((next.at-nowH)*3600)),hh=Math.floor(diff/3600),mm=Math.floor(diff%3600/60),ss=diff%60;
+ document.getElementById("prayerCity").textContent=cur.name;
+ document.getElementById("prayerDate").textContent=local.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+ document.getElementById("prayerNext").textContent=next.name+" "+fmt(next.at)+(next.day?" besok":"")+" • "+hh+" jam "+mm+" mnt "+ss+" dtk lagi";
+ document.getElementById("prayerGrid").innerHTML=names.map(function(n){return '<div class="prayer-item'+(n===next.name&&!next.day?" active":"")+'"><span>'+n+'</span><b>'+fmt(t[n])+'</b></div>'}).join("");
+}
+function nearest(lat,lng){var best=CITIES[0],bd=1e9;CITIES.forEach(function(c){var d=(c[1]-lat)*(c[1]-lat)+(c[2]-lng)*(c[2]-lng);if(d<bd){bd=d;best=c}});return best}
+function locate(){
+ if(!navigator.geolocation)return;
+ navigator.geolocation.getCurrentPosition(function(p){
+  var lat=p.coords.latitude,lng=p.coords.longitude,tz=-new Date().getTimezoneOffset()/60;
+  cur={name:"Lokasi Anda ("+lat.toFixed(2)+", "+lng.toFixed(2)+")",lat:lat,lng:lng,tz:tz};render();
+  fetch("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude="+lat+"&longitude="+lng+"&localityLanguage=id")
+   .then(function(r){return r.json()}).then(function(j){var city=j.city||j.locality||j.principalSubdivision;if(city){cur.name=city;render()}})
+   .catch(function(){cur.name="Dekat "+nearest(lat,lng)[0];render()});
+ },function(){render()},{timeout:8000});
+}
+sel.addEventListener("change",function(){var c=CITIES[+sel.value];cur={name:c[0],lat:c[1],lng:c[2],tz:c[3]};render()});
+document.getElementById("prayerLocate").addEventListener("click",locate);
+render();setInterval(render,1000);locate();
+window.__prayerTimes=times;
+})();
 </script>
 </body>
 </html>
