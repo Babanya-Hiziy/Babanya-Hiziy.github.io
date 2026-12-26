@@ -1,697 +1,366 @@
 <!doctype html>
-<html lang="id">
+<html lang="id" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Perpustakaan video animasi dakwah Babanya_Hiziy. Ngaji Fathul Qarib + Dalilnya dan Adab Anak Muslim, tersusun per kategori dan ditonton melalui YouTube Al Anshar TV.">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0b6b4f">
-<link rel="canonical" href="https://babanya-hiziy.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Babanya_Hiziy">
-<meta property="og:title" content="Babanya_Hiziy — Perpustakaan Video Animasi Dakwah">
-<meta property="og:description" content="Ngaji Fathul Qarib + Dalilnya dan Adab Anak Muslim. Video animasi dakwah tersusun per kategori, ditonton melalui YouTube Al Anshar TV.">
-<meta property="og:url" content="https://babanya-hiziy.github.io/">
-<meta property="og:image" content="https://i.ytimg.com/vi/nAA7ch7N7Yo/hqdefault.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Contoh desain ramping perpustakaan video animasi dakwah Babanya_Hiziy: Ngaji Fathul Qarib + Dalilnya, Adab Anak Muslim, dan Tausiyah Hati.">
+<meta name="theme-color" content="#0b5c43">
 <link rel="icon" href="data:,">
-<title>Babanya_Hiziy — Perpustakaan Video Animasi Dakwah</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Babanya_Hiziy — Perpustakaan Video Dakwah</title>
 <style>
 :root{
-  color-scheme:light dark;
-  --bg:#eef5f1; --surface:#ffffff; --surface2:#e3efe8; --ink:#10231d; --muted:#5b7067;
-  --line:#d3e2da; --emerald:#0b6b4f; --emerald2:#0e8a64; --navy:#0a1f33; --navy2:#0d2c46;
-  --gold:#c99a2e; --gold-soft:#f3dfae; --gold-ink:#7a5a12; --soon-bg:#eef1ee; --soon-ink:#68766f;
-  --shadow:0 14px 34px rgba(10,45,35,.10); --radius:20px;
+  --bg:#eef5f0;--card:#ffffff;--card2:#e6f0e9;--ink:#123128;--muted:#5f766b;
+  --line:#d8e5dc;--green:#0b5c43;--green2:#0e7a57;--deep:#083f30;--gold:#c99a2e;
+  --gold-soft:#f6e7bd;--shadow:0 10px 28px rgba(8,63,48,.09);--radius:22px;
 }
-@media (prefers-color-scheme:dark){
-  :root{--bg:#07131c;--surface:#0d2233;--surface2:#10304a;--ink:#eef6f1;--muted:#a9bfb4;--line:#1e3d52;
-  --emerald:#2fbf8f;--emerald2:#35d09c;--gold:#e3b94e;--gold-soft:#3a2f14;--gold-ink:#f0d48a;
-  --soon-bg:#122a3d;--soon-ink:#93a89d;--shadow:0 14px 34px rgba(0,0,0,.35)}
+html[data-theme="dark"]{
+  --bg:#071711;--card:#0e241c;--card2:#143126;--ink:#eef7f1;--muted:#a9c0b3;
+  --line:#1e4032;--green:#2fbf8f;--green2:#35d09c;--deep:#062e23;--gold:#e3b94e;
+  --gold-soft:#3a2f14;--shadow:0 10px 28px rgba(0,0,0,.32);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);
-  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));line-height:1.55}
-button,input{font:inherit}
-button{min-height:44px;cursor:pointer}
-a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
-h1,h2,h3{line-height:1.18;margin:0}
-p{margin:0}
-.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
-.section{padding:34px 0 6px}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
-.section-head h2{font-size:clamp(1.45rem,4vw,2rem);letter-spacing:-.02em}
-.section-head p{color:var(--muted);max-width:560px;margin-top:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;
+  padding-bottom:calc(92px + env(safe-area-inset-bottom,0px));
+  transition:background .2s ease,color .2s ease}
+a{color:inherit}button,input{font:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.16;letter-spacing:-.02em}
 
-/* Hero */
-.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#071a2c 0%,#0a2e3a 52%,#0b5c43 100%);color:#f2f8f4}
-.hero::before{content:"";position:absolute;inset:0;opacity:.16;
-  background-image:radial-gradient(circle at 1px 1px,#e9c96a 1.2px,transparent 0);background-size:26px 26px}
-.hero-inner{position:relative;display:grid;gap:26px;padding-top:38px;padding-bottom:34px}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(233,201,106,.16);border:1px solid rgba(233,201,106,.45);
-  color:#f3dfae;border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:700;width:fit-content}
-.hero h1{font-size:clamp(2rem,7vw,3.4rem);letter-spacing:-.03em;max-width:640px;margin-top:16px}
-.hero h1 .gold{color:#e9c96a}
-.hero-subtitle{font-size:clamp(1.25rem,4vw,1.7rem);font-weight:800;letter-spacing:-.01em;color:#fff;margin-top:10px}
-.hero .lead{color:#cfe3d8;max-width:580px;margin-top:14px;font-size:1.05rem}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;border:1px solid transparent;
-  padding:12px 22px;font-weight:800;text-decoration:none;transition:transform .15s ease,background .15s ease}
-.btn:active{transform:scale(.98)}
-.btn-gold{background:linear-gradient(180deg,#eecf7d,#d9ae3f);color:#2c2105}
-.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35);color:#fff}
-.btn-emerald{background:var(--emerald);color:#fff}
-@media (prefers-color-scheme:dark){.btn-emerald{color:#04231a}}
-.btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
-.hero-stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:26px}
-.hero-stats>div{flex:1 1 96px;min-width:0}
-.hero-stats b{display:block;font-size:1.35rem;color:#fff}
-.hero-stats span{font-size:.85rem;color:#a9c6b8}
-.hero-art{border-radius:26px;overflow:hidden;border:1px solid rgba(233,201,106,.4);box-shadow:0 24px 50px rgba(0,0,0,.35)}
-.hero-art svg{display:block;width:100%;height:auto}
-@media(min-width:860px){.hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;padding-top:54px;padding-bottom:48px}}
+/* Kepala */
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:16px 0 10px}
+.greet{font-size:.92rem;color:var(--muted);font-weight:650}
+.top h1{font-size:clamp(1.45rem,5vw,2.2rem);color:var(--green);margin-top:2px}
+html[data-theme="dark"] .top h1{color:var(--ink)}
+.top .sub{color:var(--muted);margin-top:3px;font-size:.92rem;max-width:560px}
+.toggle{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:38px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:7px 12px;font-weight:800;box-shadow:var(--shadow)}
+.toggle svg{width:20px;height:20px;color:var(--gold)}
 
-/* Search */
-.search-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
-  padding:18px;margin-top:-26px;position:relative;z-index:2}
-.search-row{display:flex;gap:10px;flex-wrap:wrap}
-.search-box{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:var(--surface2);border:1.5px solid var(--line);
-  border-radius:14px;padding:0 14px}
-.search-box:focus-within{border-color:var(--emerald2)}
-.search-box input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);padding:14px 0;outline:none;font-size:1rem}
-.search-box svg{flex:none;color:var(--muted)}
+/* Hero ramping */
+.hero{background:linear-gradient(145deg,var(--deep),#0b5c43 68%,#0e7a57);color:#f2f8f4;
+  border-radius:20px;padding:16px 16px 14px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-52px;top:-52px;width:190px;height:190px;
+  border-radius:50%;background:rgba(246,231,189,.14)}
+.eyebrow{font-size:.78rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase;color:var(--gold)}
+.hero .eyebrow{color:#f0d48a}
+.hero h2{font-size:clamp(1.35rem,5vw,2rem);max-width:640px;margin:5px 0 5px;position:relative;z-index:1}
+.hero p{color:#d7eadf;max-width:600px;font-size:.94rem;position:relative;z-index:1}
+.actions{display:flex;gap:8px;flex-wrap:nowrap;margin-top:12px;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;
+  border-radius:999px;padding:8px 14px;font-size:.92rem;white-space:nowrap;font-weight:850;text-decoration:none;border:1px solid transparent}
+.btn-gold{background:#e9c96a;color:#2c2105}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.38);color:#fff}
+.btn-green{background:var(--green);color:#fff}
+html[data-theme="dark"] .btn-green{color:#04231a}
+.btn-soft{background:var(--card2);color:var(--green);border-color:var(--line)}
+
+/* Statistik + menu ikon */
+.stats{display:flex;gap:8px;margin-top:10px}
+.stat{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 4px;
+  text-align:center;box-shadow:var(--shadow);display:flex;align-items:baseline;justify-content:center;gap:5px;flex-wrap:wrap}
+.stat b{font-size:1.15rem;color:var(--green);line-height:1.1}
+.stat span{font-size:.74rem;color:var(--muted);font-weight:650}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.menu a{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+  padding:10px 2px 8px;text-align:center;text-decoration:none;font-weight:800;font-size:.76rem}
+.menu svg{width:22px;height:22px;color:var(--green);display:block;margin:0 auto 4px}
+@media(max-width:380px){.menu a{font-size:.7rem}.actions .btn{padding:8px 10px;font-size:.86rem}}
+
+/* Bagian */
+section{padding-top:34px}
+.head{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:15px}
+.head h2{font-size:clamp(1.5rem,5vw,2.1rem);margin-top:5px}
+.head p{color:var(--muted);max-width:560px;margin-top:6px}
+
+/* Cari + saring */
+.search{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:16px}
+.search-box{display:flex;align-items:center;gap:10px;background:var(--card2);
+  border:1.5px solid var(--line);border-radius:15px;padding:0 14px}
+.search-box:focus-within{border-color:var(--green2)}
+.search-box svg{width:20px;height:20px;color:var(--muted);flex:none}
+.search-box input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);
+  padding:14px 0;outline:none;font-size:1rem}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.chip{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.9rem}
-.chip[aria-pressed="true"]{background:var(--emerald);border-color:var(--emerald);color:#fff}
-@media (prefers-color-scheme:dark){.chip[aria-pressed="true"]{color:#04231a}}
-.search-note{color:var(--muted);font-size:.9rem;margin-top:10px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;
+  padding:9px 16px;font-weight:800;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+html[data-theme="dark"] .chip[aria-pressed="true"]{color:#04231a}
+.note{color:var(--muted);font-size:.9rem;margin-top:10px}
 
-/* Episode cards */
-.grid{display:grid;gap:16px}
-@media(min-width:680px){.grid.eps{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:980px){.grid.eps{grid-template-columns:repeat(3,1fr)}}
-.ep-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-  display:flex;flex-direction:column;box-shadow:var(--shadow)}
-.ep-thumb{position:relative;aspect-ratio:16/9}
-.ep-thumb svg{position:absolute;inset:0;width:100%;height:100%}
-.ep-badge{position:absolute;top:12px;left:12px;background:#0a1f33;color:#f3dfae;font-weight:800;font-size:.78rem;
-  letter-spacing:.06em;padding:5px 11px;border-radius:8px;border:1px solid rgba(233,201,106,.6)}
-.ep-new{position:absolute;top:12px;right:12px;background:#d9ae3f;color:#2c2105;font-weight:800;font-size:.78rem;
-  padding:5px 11px;border-radius:999px}
-.play-dot{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92);
-  display:grid;place-items:center;color:#0b5c43}
-.ep-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.ep-meta{font-size:.82rem;font-weight:700;color:var(--emerald)}
-.ep-body h3{font-size:1.15rem}
-.ep-body p{color:var(--muted);font-size:.94rem;flex:1}
-.ep-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;flex-wrap:wrap}
-.status{font-size:.82rem;font-weight:800;padding:5px 11px;border-radius:999px}
-.status.ready{background:var(--surface2);color:var(--emerald)}
-.status.soon{background:var(--soon-bg);color:var(--soon-ink)}
-.watch-btn{background:var(--emerald);color:#fff;border:0;border-radius:999px;padding:10px 20px;font-weight:800;
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;min-height:44px}
-@media (prefers-color-scheme:dark){.watch-btn{color:#04231a}}
-.empty{background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius);padding:30px 20px;text-align:center;color:var(--muted)}
+/* Katalog */
+.grid{display:grid;gap:15px}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--deep)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:11px;left:11px;background:rgba(6,46,35,.92);color:#f6e7bd;
+  font-size:.75rem;font-weight:850;letter-spacing:.06em;padding:5px 10px;border-radius:8px}
+.new{position:absolute;top:11px;right:11px;background:#e9c96a;color:#2c2105;
+  font-size:.75rem;font-weight:850;padding:5px 10px;border-radius:999px}
+.body{padding:16px 17px 17px;display:flex;flex-direction:column;gap:7px;flex:1}
+.meta{font-size:.82rem;font-weight:800;color:var(--green)}
+.body h3{font-size:1.18rem}
+.body p.desc{color:var(--muted);font-size:.95rem;flex:1}
+.foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.foot .btn{min-height:44px;padding:10px 17px}
+.empty{background:var(--card);border:1.5px dashed var(--line);border-radius:var(--radius);
+  padding:28px 18px;text-align:center;color:var(--muted)}
 
-/* Latest banner */
-.latest{display:grid;gap:0;background:linear-gradient(140deg,var(--navy) 0%,#0b4a38 100%);color:#f2f8f4;
-  border-radius:26px;overflow:hidden;border:1px solid rgba(233,201,106,.35)}
-.latest-body{padding:26px}
-.latest h3{font-size:clamp(1.5rem,5vw,2.1rem);margin:10px 0 8px}
-.latest p{color:#cfe3d8;max-width:520px}
-.latest .eyebrow{color:#e9c96a}
-.latest-art{min-height:190px;position:relative}
-.latest-art svg{position:absolute;inset:0;width:100%;height:100%}
-@media(min-width:820px){.latest{grid-template-columns:1.2fr .8fr}.latest-art{min-height:100%}}
-
-/* Adab feature */
-.adab-feature{display:grid;gap:0;background:linear-gradient(140deg,#fff3cf 0%,#e7f6e9 52%,#dff2ff 100%);color:#18332a;
-  border-radius:26px;overflow:hidden;border:1px solid #ecd28a;box-shadow:var(--shadow)}
-.adab-body{padding:26px}
-.adab-body .eyebrow{color:#8a6410}
-.adab-body h3{font-size:clamp(1.5rem,5vw,2.1rem);margin:10px 0 8px}
-.adab-body p{color:#496257;max-width:540px}
-.adab-body .btn-outline{border-color:rgba(11,107,79,.38);color:#14513e;background:rgba(255,255,255,.45)}
-.adab-art{min-height:210px;position:relative}
-.adab-art svg{position:absolute;inset:0;width:100%;height:100%}
-@media(min-width:820px){.adab-feature{grid-template-columns:1.2fr .8fr}.adab-art{min-height:100%}}
-
-/* Folder explorer */
-.explorer{background:var(--surface);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:20px}
-.crumbs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
-.crumb{background:var(--surface2);border:1px solid var(--line);color:var(--ink);border-radius:999px;
-  padding:8px 15px;font-weight:700;font-size:.9rem}
-.crumb.current{background:var(--navy);color:#f3dfae;border-color:var(--navy)}
-.crumb-sep{color:var(--muted);font-weight:800}
-.explorer-title{font-size:1.35rem;margin:12px 0 4px}
-.explorer-sub{color:var(--muted);margin-bottom:16px;max-width:640px}
-.folder-grid{display:grid;gap:14px}
-@media(min-width:680px){.folder-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:980px){.folder-grid{grid-template-columns:repeat(3,1fr)}}
-.folder{text-align:left;background:var(--surface2);border:1.5px solid var(--line);border-radius:18px;padding:18px;
-  color:var(--ink);display:flex;flex-direction:column;gap:8px;width:100%}
-.folder:hover{border-color:var(--emerald2)}
-.folder .f-ico{width:48px;height:48px;border-radius:14px;background:linear-gradient(150deg,#0b6b4f,#0a2e3a);
-  display:grid;place-items:center;color:#f3dfae}
-.folder h3{font-size:1.1rem}
-.folder p{color:var(--muted);font-size:.92rem;flex:1}
-.folder .f-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.85rem;font-weight:800;color:var(--emerald)}
-.folder.soon{opacity:.75;cursor:default}
-.folder.soon:hover{border-color:var(--line)}
-.folder.soon .f-ico{background:var(--soon-bg);color:var(--soon-ink)}
-.folder.soon .f-foot{color:var(--soon-ink)}
-.back-btn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:9px 18px;font-weight:800;margin-bottom:14px}
-
-/* Roadmap */
-.roadmap{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
-.road-step{flex:1 1 130px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-align:center}
-.road-step b{display:block}
-.road-step span{font-size:.82rem;color:var(--muted)}
-.road-step.active{border-color:var(--emerald2);background:var(--surface2)}
-.road-step.active span{color:var(--emerald);font-weight:800}
-.road-arrow{align-self:center;color:var(--muted);font-weight:800}
-
-/* Soon fields */
-.soon-row{display:flex;gap:10px;flex-wrap:wrap}
-.soon-pill{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1.5px dashed var(--line);
-  border-radius:999px;padding:11px 18px;font-weight:700;color:var(--muted)}
-.soon-pill small{background:var(--gold-soft);color:var(--gold-ink);font-weight:800;border-radius:999px;padding:2px 9px;font-size:.72rem}
-
-/* About */
-.about-grid{display:grid;gap:14px}
-@media(min-width:820px){.about-grid{grid-template-columns:repeat(3,1fr)}}
-.source{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
-.source .arabic{font-family:"Amiri",serif;font-size:1.5rem;color:var(--gold-ink);direction:rtl;text-align:right;line-height:1.4}
-.source h3{margin:8px 0 6px}
+/* Sumber */
+.sources{display:grid;gap:12px}
+@media(min-width:820px){.sources{grid-template-columns:repeat(3,1fr)}}
+.source{background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:19px;box-shadow:var(--shadow)}
+.source .role{font-size:.75rem;font-weight:850;letter-spacing:.11em;text-transform:uppercase;color:var(--green)}
+.source h3{margin:7px 0 6px;font-size:1.15rem}
 .source p{color:var(--muted);font-size:.94rem}
-.source .role{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--emerald)}
 
-footer{margin-top:48px;background:var(--navy);color:#cfe3d8}
-footer .wrap{padding:30px 18px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-footer b{color:#f3dfae}
-footer p{font-size:.92rem;max-width:620px;margin-top:6px}
+footer{margin-top:42px;background:var(--deep);color:#d7eadf}
+footer .wrap{padding:28px 16px}
+footer b{color:#f6e7bd}
+footer p{font-size:.93rem;max-width:620px;margin-top:6px}
 
-.prayer-card{background:linear-gradient(135deg,var(--navy),#0b5c46);color:#fff;border-radius:var(--radius);padding:20px;margin-top:22px;box-shadow:var(--shadow)}
-.prayer-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:end}
-.prayer-head h2{font-size:1.35rem}.prayer-loc{opacity:.9;font-size:.92rem}
-.prayer-next{font-weight:800;color:var(--gold-soft)}
-.prayer-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}
-.prayer-item{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 6px;text-align:center}
-.prayer-item.active{background:var(--gold);color:#241a02;border-color:var(--gold)}
-.prayer-item b{display:block;font-size:1.05rem}.prayer-item span{font-size:.82rem;opacity:.9}
-.prayer-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
-.prayer-tools select,.prayer-tools button{min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.35);padding:8px 12px;font:inherit}
-.prayer-tools button{background:#fff;color:#0b5c46;font-weight:800;cursor:pointer}
-.prayer-note{font-size:.82rem;opacity:.85;margin-top:10px}
-@media(max-width:640px){.prayer-grid{grid-template-columns:repeat(3,1fr)}.prayer-item:nth-child(4){grid-column:1/2}}
+/* Navigasi bawah sederhana */
+.bottom{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));
+  z-index:10;max-width:560px;margin:0 auto;background:var(--card);border:1px solid var(--line);
+  border-radius:22px;box-shadow:0 14px 36px rgba(0,0,0,.18);
+  display:grid;grid-template-columns:repeat(4,1fr);padding:7px}
+.bottom a{text-align:center;text-decoration:none;font-size:.76rem;font-weight:800;
+  color:var(--muted);border-radius:16px;padding:7px 2px 6px}
+.bottom a.active{background:var(--green);color:#fff}
+html[data-theme="dark"] .bottom a.active{color:#04231a}
+.bottom svg{width:23px;height:23px;display:block;margin:0 auto 3px}
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<header class="hero">
-  <div class="wrap hero-inner">
+  <header class="top" id="beranda">
     <div>
-      <span class="badge">✦ 9 video sudah tayang · Fiqih, Adab Anak &amp; Tausiyah Hati</span>
-      <h1><span class="gold">Babanya_Hiziy</span></h1>
-      <p class="hero-subtitle">Perpustakaan Video Animasi Dakwah</p>
-      <p class="lead">Semua video kajian tersusun rapi seperti rak kitab: mulai dari kategori, kitab atau seri, pembahasan, sampai episode — biar gampang diikuti urut dari awal sampai khatam, insyaAllah. Tujuh episode pertama Kitab Thaharah, Adab Anak Muslim Seri 1, dan Tausiyah Hati tentang iman futur sudah bisa ditonton melalui YouTube Al Anshar TV.</p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="#perpustakaan">📚 Jelajahi Perpustakaan</a>
-        <a class="btn btn-ghost" href="#terbaru">▶ Terbaru Fiqih</a>
-        <a class="btn btn-ghost" href="#adab">🌼 Adab Anak Muslim</a>
-      </div>
-      <div class="hero-stats">
-        <div><b>9</b><span>video sudah tayang</span></div>
-        <div><b>7</b><span>episode Fathul Qarib</span></div>
-        <div><b>2</b><span>seri selingan: Adab &amp; Tausiyah</span></div>
-      </div>
+      <p class="greet">Assalamu'alaikum</p>
+      <h1>Babanya_Hiziy</h1>
+      <p class="sub">Perpustakaan video animasi dakwah, tersusun rapi dan ringan dibuka di HP.</p>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 520 400" role="img" aria-label="Ilustrasi pemandangan sungai dan masjid di kejauhan">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2c46"/><stop offset=".62" stop-color="#0e5c4b"/><stop offset="1" stop-color="#12805f"/></linearGradient>
-          <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd4c1"/><stop offset="1" stop-color="#1b7f8c"/></linearGradient>
-        </defs>
-        <rect width="520" height="400" fill="url(#sky)"/>
-        <circle cx="428" cy="74" r="34" fill="#f3dfae"/><circle cx="428" cy="74" r="48" fill="#f3dfae" opacity=".18"/>
-        <g fill="#f3dfae" opacity=".85"><circle cx="60" cy="52" r="2.4"/><circle cx="130" cy="88" r="2"/><circle cx="220" cy="44" r="2.4"/><circle cx="310" cy="80" r="1.8"/><circle cx="90" cy="140" r="1.8"/><circle cx="370" cy="130" r="2"/></g>
-        <path d="M0 250 Q130 190 260 238 T520 226 V400 H0Z" fill="#0a4636"/>
-        <path d="M0 292 Q150 246 300 282 T520 276 V400 H0Z" fill="#08382c"/>
-        <g fill="#062a33">
-          <rect x="356" y="196" width="96" height="58" rx="4"/>
-          <path d="M404 150 q34 26 40 48 h-80 q6-22 40-48Z"/>
-          <rect x="400" y="128" width="8" height="26"/><circle cx="404" cy="122" r="6" fill="#e9c96a"/>
-          <rect x="330" y="168" width="14" height="86"/><path d="M337 140 l10 28 h-20Z"/>
-          <rect x="464" y="168" width="14" height="86"/><path d="M471 140 l10 28 h-20Z"/>
-        </g>
-        <g fill="#f3dfae"><rect x="384" y="216" width="12" height="22" rx="6"/><rect x="412" y="216" width="12" height="22" rx="6"/><rect x="334" y="196" width="6" height="14" rx="3"/><rect x="468" y="196" width="6" height="14" rx="3"/></g>
-        <path d="M150 400 Q196 336 168 300 Q146 272 196 258 Q250 244 236 400Z" fill="url(#river)" opacity=".95"/>
-        <path d="M186 392 Q214 340 196 306" stroke="#eafaf3" stroke-width="5" fill="none" stroke-linecap="round" opacity=".65"/>
-        <path d="M214 396 Q238 348 224 318" stroke="#eafaf3" stroke-width="4" fill="none" stroke-linecap="round" opacity=".45"/>
-        <g fill="#0d5c43"><path d="M52 316 l20-52 20 52Z"/><path d="M84 330 l17-44 17 44Z"/><path d="M452 330 l18-46 18 46Z"/></g>
-        <g stroke="#e9c96a" stroke-width="2" fill="none" opacity=".8"><path d="M36 356 q14-10 28 0 q14 10 28 0"/><path d="M420 366 q14-10 28 0 q14 10 28 0"/></g>
-      </svg>
+    <button class="toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Ganti mode terang dan gelap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <span id="themeLabel">Gelap</span>
+    </button>
+  </header>
+
+  <div class="hero" id="terbaru">
+    <p class="eyebrow">Terbaru Fiqih · Episode 07</p>
+    <h2>Sunnah Wudhu</h2>
+    <p>Sepuluh sunnah wudhu dari Matan Abi Syuja' beserta dalil peragaan wudhu Nabi, HR. Bukhari 183 dan Muslim 235.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="https://youtube.com/shorts/_hSgOiDzBho" target="_blank" rel="noopener noreferrer">▶ Tonton di YouTube</a>
+      <a class="btn btn-ghost" href="#katalog">Lihat Katalog</a>
     </div>
   </div>
-</header>
 
-<main class="wrap">
+  <div class="stats" aria-label="Ringkasan katalog">
+    <div class="stat"><b>9</b><span>video tayang</span></div>
+    <div class="stat"><b>7</b><span>episode fiqih</span></div>
+    <div class="stat"><b>2</b><span>seri selingan</span></div>
+  </div>
 
-  <section class="prayer-card" aria-label="Widget waktu shalat">
-    <div class="prayer-head">
-      <div><p class="eyebrow" style="color:var(--gold-soft)">Waktu Shalat</p>
-      <h2 id="prayerCity">Jakarta (standar Indonesia)</h2>
-      <p class="prayer-loc" id="prayerDate"></p></div>
-      <p class="prayer-next" id="prayerNext">Menghitung…</p>
-    </div>
-    <div class="prayer-grid" id="prayerGrid"></div>
-    <div class="prayer-tools">
-      <button type="button" id="prayerLocate">📍 Pakai Lokasi Saya</button>
-      <label>Pilih kota <select id="prayerSelect" aria-label="Pilih kota manual"></select></label>
-    </div>
-    <p class="prayer-note">Metode Kemenag Indonesia (Subuh 20°, Isya 18°, Ashar Syafi'i), dihitung otomatis di perangkat pengunjung. Jadwal resmi setempat tetap jadi acuan utama.</p>
-  </section>
+  <nav class="menu" aria-label="Menu kategori">
+    <a href="#katalog" data-jump="Fiqih">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+      Fiqih</a>
+    <a href="#katalog" data-jump="Tausiyah Hati">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.7-9A5.4 5.4 0 0 1 12 6.4 5.4 5.4 0 0 1 21.7 12C19.5 16.4 12 21 12 21Z"/></svg>
+      Tausiyah Hati</a>
+    <a href="#katalog" data-jump="Adab Anak Muslim">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8a2.6 2.6 0 0 1 2.6 2.6c0 1.8-2.6 3.4-2.6 3.4s-2.6-1.6-2.6-3.4A2.6 2.6 0 0 1 12 2.8ZM21.2 12a2.6 2.6 0 0 1-2.6 2.6c-1.8 0-3.4-2.6-3.4-2.6s1.6-2.6 3.4-2.6a2.6 2.6 0 0 1 2.6 2.6ZM12 21.2a2.6 2.6 0 0 1-2.6-2.6c0-1.8 2.6-3.4 2.6-3.4s2.6 1.6 2.6 3.4a2.6 2.6 0 0 1-2.6 2.6ZM2.8 12a2.6 2.6 0 0 1 2.6-2.6c1.8 0 3.4 2.6 3.4 2.6s-1.6 2.6-3.4 2.6A2.6 2.6 0 0 1 2.8 12Z"/></svg>
+      Adab Anak</a>
+    <a href="#tentang">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      Tentang</a>
+  </nav>
 
-  <!-- Search -->
-  <section class="search-card" aria-label="Pencarian episode">
-    <div class="search-row">
-      <label class="search-box">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-        <input id="searchInput" type="search" placeholder="Cari judul video… misalnya: air, wudhu, adab, bismillah" aria-label="Cari judul video">
-      </label>
-      <button class="btn btn-emerald" id="clearSearch" type="button">Tampilkan Semua</button>
-    </div>
-    <div class="chips" role="group" aria-label="Saring berdasarkan kategori">
-      <button class="chip" type="button" data-filter="semua" aria-pressed="true">Semua</button>
-      <button class="chip" type="button" data-filter="Fiqih" aria-pressed="false">Fiqih</button>
-      <button class="chip" type="button" data-filter="Adab Anak Muslim" aria-pressed="false">Adab Anak Muslim</button>
-      <button class="chip" type="button" data-filter="Tausiyah Hati" aria-pressed="false">Tausiyah Hati</button>
-    </div>
-    <p class="search-note" id="searchNote">Menampilkan 9 video yang sudah tayang. Ketik kata kunci atau pilih kategori untuk menyaring.</p>
-  </section>
-
-  <!-- Search / all episodes -->
-  <section class="section" id="daftar">
-    <div class="section-head">
-      <div><p class="eyebrow">Daftar Video</p><h2 id="listTitle">Daftar Video</h2></div>
+  <section id="katalog">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Katalog</p>
+        <h2 id="listTitle">Semua Video</h2>
+        <p>Sembilan video yang sudah tayang. Cari judul atau saring kategorinya.</p>
+      </div>
       <p id="listCount"></p>
     </div>
-    <div class="grid eps" id="episodeGrid"></div>
-    <div class="empty" id="episodeEmpty" hidden>
-      <p><b>Belum ketemu.</b><br>Coba kata kunci lain, misalnya “air”, “wudhu”, “adab”, atau “bismillah”.</p>
+
+    <div class="search">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="searchInput" type="search" placeholder="Cari: air, wudhu, adab, futur…" aria-label="Cari judul video">
+      </label>
+      <div class="chips" role="group" aria-label="Saring kategori">
+        <button class="chip" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+        <button class="chip" type="button" data-filter="Fiqih" aria-pressed="false">Fiqih</button>
+        <button class="chip" type="button" data-filter="Tausiyah Hati" aria-pressed="false">Tausiyah Hati</button>
+        <button class="chip" type="button" data-filter="Adab Anak Muslim" aria-pressed="false">Adab Anak Muslim</button>
+      </div>
+      <p class="note" id="searchNote">Menampilkan 9 video yang sudah tayang.</p>
+    </div>
+
+    <div class="grid" id="grid" style="margin-top:15px"></div>
+    <div class="empty" id="empty" hidden style="margin-top:15px">
+      <p><b>Belum ketemu.</b><br>Coba kata lain, misalnya “air”, “wudhu”, “adab”, atau “futur”.</p>
     </div>
   </section>
 
-  <!-- Latest + continue -->
-  <section class="section" id="terbaru">
-    <div class="latest">
-      <div class="latest-body">
-        <p class="eyebrow">Terbaru di Fiqih · Lanjutkan Kajian</p>
-        <h3>Ngaji Fathul Qarib + Dalilnya — Episode 07: Sunnah Wudhu</h3>
-        <p>Sepuluh sunnah wudhu dari Matan Abi Syuja' beserta dalil peragaan wudhu Nabi (HR. Bukhari 183 dan Muslim 235). Tonton langsung di YouTube Al Anshar TV.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold" href="https://youtube.com/shorts/_hSgOiDzBho" target="_blank" rel="noopener noreferrer">▶ Tonton di YouTube</a>
-          <button class="btn btn-ghost" type="button" id="gotoThaharah">Lihat Urutan Thaharah</button>
-        </div>
-      </div>
-      <div class="latest-art" aria-hidden="true">
-        <svg viewBox="0 0 420 320" preserveAspectRatio="xMidYMid slice">
-          <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d4a63"/><stop offset=".58" stop-color="#0b6b57"/><stop offset="1" stop-color="#12805f"/></linearGradient></defs>
-          <rect width="420" height="320" fill="url(#lg)"/>
-          <circle cx="210" cy="160" r="112" fill="#f3dfae" opacity=".16"/>
-          <circle cx="210" cy="160" r="84" fill="#f3dfae" opacity=".12"/>
-          <g>
-            <rect x="92" y="96" width="122" height="28" rx="14" fill="#d7e3ea"/>
-            <rect x="196" y="96" width="28" height="52" rx="10" fill="#c3d5df"/>
-            <rect x="189" y="140" width="42" height="15" rx="7" fill="#e9c96a"/>
-            <rect x="132" y="64" width="15" height="36" rx="6" fill="#c3d5df"/>
-            <rect x="96" y="54" width="88" height="17" rx="8" fill="#e9c96a"/>
-            <circle cx="96" cy="62" r="11" fill="#f3dfae"/><circle cx="184" cy="62" r="11" fill="#f3dfae"/>
-            <rect x="203" y="158" width="13" height="76" rx="6" fill="#8fd4e8" opacity=".92"/>
-            <path d="M182 176 q11 16 11 24 a11 11 0 1 1-22 0 q0-8 11-24Z" fill="#8fd4e8" opacity=".85"/>
-            <path d="M240 188 q10 14 10 21 a10 10 0 1 1-20 0 q0-7 10-21Z" fill="#8fd4e8" opacity=".7"/>
-            <ellipse cx="210" cy="250" rx="106" ry="19" fill="#dceef2"/>
-            <ellipse cx="210" cy="248" rx="80" ry="12" fill="#7fd4c1"/>
-            <path d="M112 256 Q210 286 308 256 L290 288 Q210 306 130 288Z" fill="#0a5c66"/>
-          </g>
-          <g fill="#f3dfae"><path d="M76 78 l5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/><path d="M338 226 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><circle cx="330" cy="72" r="4"/><circle cx="82" cy="244" r="4"/></g>
-          <path d="M0 292 Q105 268 210 288 T420 284 V320 H0Z" fill="#07332b" opacity=".55"/>
-        </svg>
+  <section id="tentang">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Tentang &amp; Sumber</p>
+        <h2>Sumber Kitab Seri Fiqih</h2>
+        <p>Seri utama memakai tiga kitab yang saling melengkapi.</p>
       </div>
     </div>
-  </section>
-
-  <!-- Adab Anak Muslim -->
-  <section class="section" id="adab">
-    <div class="adab-feature">
-      <div class="adab-body">
-        <p class="eyebrow">Serial Anak · Baru Tayang</p>
-        <h3>Adab Anak Muslim — Seri 1: Sebelum Makan Baca Bismillah Dulu ya</h3>
-        <p>Serial anak yang berdiri sendiri, terpisah dari seri Fiqih. Yuk, biasakan membaca bismillah sebelum makan, lalu makan dan minum dengan tangan kanan.</p>
-        <div class="hero-actions">
-          <a class="btn btn-emerald" href="https://youtube.com/shorts/Y8rVjvuGW10" target="_blank" rel="noopener noreferrer">▶ Tonton di YouTube</a>
-          <a class="btn btn-outline" href="artikel/adab-seri-1-bismillah-sebelum-makan.html">📖 Baca Artikel</a>
-          <button class="btn btn-outline" type="button" data-go="adab">Lihat Folder Adab</button>
-        </div>
-      </div>
-      <div class="adab-art" aria-hidden="true">
-        <svg viewBox="0 0 420 320" preserveAspectRatio="xMidYMid slice">
-          <rect width="420" height="320" fill="#dff2ff"/>
-          <circle cx="356" cy="58" r="34" fill="#f7d774"/><circle cx="356" cy="58" r="52" fill="#f7d774" opacity=".25"/>
-          <path d="M0 238 Q105 202 210 232 T420 226 V320 H0Z" fill="#bfe6c8"/>
-          <g>
-            <rect x="58" y="104" width="92" height="118" rx="24" fill="#f6c945" stroke="#d99a25" stroke-width="5"/>
-            <path d="M76 104 q28-34 56 0Z" fill="#17211d"/>
-            <path d="M72 146 h64 M72 178 h64" stroke="#d99a25" stroke-width="4" stroke-linecap="round" opacity=".65"/>
-            <rect x="84" y="190" width="40" height="16" rx="8" fill="#fff8df"/>
-          </g>
-          <rect x="0" y="238" width="420" height="82" fill="#b5793c"/>
-          <rect x="0" y="238" width="420" height="18" fill="#d59a58"/>
-          <ellipse cx="226" cy="246" rx="96" ry="27" fill="#ffffff"/>
-          <ellipse cx="226" cy="242" rx="68" ry="18" fill="#ffe9a8"/>
-          <circle cx="198" cy="240" r="13" fill="#f2a541"/><circle cx="232" cy="236" r="15" fill="#fff8df"/><circle cx="260" cy="242" r="12" fill="#8fce62"/>
-          <g>
-            <path d="M332 164 h58 l-7 78 h-44Z" fill="#ffffff" opacity=".72"/>
-            <path d="M337 190 h48 l-4 48 h-40Z" fill="#8fd4e8"/>
-            <path d="M366 164 q18-34 42-44" stroke="#e86a92" stroke-width="9" fill="none" stroke-linecap="round"/>
-          </g>
-          <g stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9">
-            <path d="M196 202 q-12-18 0-34 q12-16 0-32"/>
-            <path d="M238 202 q-12-18 0-34 q12-16 0-32"/>
-          </g>
-          <g fill="#e9b949"><path d="M44 58 l5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/><path d="M286 82 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><circle cx="168" cy="64" r="5"/></g>
-        </svg>
-      </div>
+    <div class="sources">
+      <article class="source"><p class="role">Matan</p><h3>Matan Abi Syuja'</h3>
+        <p>Teks inti fiqih mazhab Syafi'i yang dibaca urut bab demi bab.</p></article>
+      <article class="source"><p class="role">Syarah</p><h3>Fathul Qarib</h3>
+        <p>Penjelasan atas matan, disampaikan dengan bahasa yang ringan.</p></article>
+      <article class="source"><p class="role">Dalil</p><h3>At-Tadzhib</h3>
+        <p>Sumber dalil yang menyertai tiap pembahasan.</p></article>
     </div>
   </section>
-
-  <!-- Folder explorer -->
-  <section class="section" id="perpustakaan">
-    <div class="section-head">
-      <div><p class="eyebrow">Folder Kajian</p><h2>Jelajahi Perpustakaan</h2>
-      <p>Fiqih tersusun <b>Bidang ilmu → Kitab → Pembahasan → Episode</b>, sedangkan Adab Anak Muslim berdiri sebagai serial anak tersendiri. Klik foldernya untuk masuk, gunakan breadcrumb untuk kembali.</p></div>
-    </div>
-    <div class="explorer">
-      <nav class="crumbs" id="crumbs" aria-label="Jalan kembali"></nav>
-      <h3 class="explorer-title" id="explorerTitle"></h3>
-      <p class="explorer-sub" id="explorerSub"></p>
-      <div id="explorerBody"></div>
-    </div>
-  </section>
-
-  <!-- Roadmap -->
-  <section class="section">
-    <div class="section-head">
-      <div><p class="eyebrow">Peta Perjalanan</p><h2>Perjalanan Fathul Qarib</h2>
-      <p>Kita mulai dari Thaharah dan berjalan urut mengikuti kitab. Pembahasan berikutnya dibuka setelah yang sekarang selesai.</p></div>
-    </div>
-    <div class="roadmap">
-      <div class="road-step active"><b>Thaharah</b><span>Sedang berjalan · Ep. 01–06</span></div><span class="road-arrow">→</span>
-      <div class="road-step"><b>Shalat</b><span>Segera hadir</span></div><span class="road-arrow">→</span>
-      <div class="road-step"><b>Zakat</b><span>Segera hadir</span></div><span class="road-arrow">→</span>
-      <div class="road-step"><b>Puasa</b><span>Segera hadir</span></div><span class="road-arrow">→</span>
-      <div class="road-step"><b>Haji</b><span>Segera hadir</span></div><span class="road-arrow">→</span>
-      <div class="road-step"><b>…dan seterusnya</b><span>Sampai khatam, insyaAllah</span></div>
-    </div>
-  </section>
-
-  <!-- Soon fields -->
-  <section class="section">
-    <div class="section-head">
-      <div><p class="eyebrow">Bidang Lainnya</p><h2>Segera Hadir, InsyaAllah</h2>
-      <p>Rangkanya sudah disiapkan. Bidang ini akan dibuka begitu kajiannya mulai dibuat, supaya tidak ada folder kosong.</p></div>
-    </div>
-    <div class="soon-row">
-      <span class="soon-pill">🌙 Aqidah <small>Segera hadir</small></span>
-      <span class="soon-pill">🤲 Tazkiyatun Nafs <small>Segera hadir</small></span>
-      <span class="soon-pill">📜 Hadits <small>Segera hadir</small></span>
-      <span class="soon-pill">✍️ Nahwu-Shorof <small>Segera hadir</small></span>
-      <span class="soon-pill">📖 Tafsir <small>Segera hadir</small></span>
-      <span class="soon-pill">🌿 Nasihat Ulama <small>Segera hadir</small></span>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section" id="tentang">
-    <div class="section-head">
-      <div><p class="eyebrow">Tentang &amp; Sumber Kitab</p><h2>Sumber Kitab Seri Fiqih</h2>
-      <p>Seri utama “Ngaji Fathul Qarib + Dalilnya” memakai tiga kitab yang saling melengkapi. Adab Anak Muslim berjalan sebagai serial anak tersendiri.</p></div>
-    </div>
-    <div class="about-grid">
-      <article class="source">
-        <p class="role">Matan</p>
-        <p class="arabic" lang="ar">مَتْنُ أَبِي شُجَاعٍ</p>
-        <h3>Matan Abi Syuja'</h3>
-        <p>Teks inti fiqih mazhab Syafi'i yang ringkas dan padat. Matan inilah yang dibaca dan dihafal urutannya, bab demi bab.</p>
-      </article>
-      <article class="source">
-        <p class="role">Syarah / Penjelasan</p>
-        <p class="arabic" lang="ar">فَتْحُ الْقَرِيبِ</p>
-        <h3>Fathul Qarib</h3>
-        <p>Penjelasan atas Matan Abi Syuja'. Dari kitab inilah uraian tiap pembahasan diambil, lalu disampaikan dengan bahasa yang ringan.</p>
-      </article>
-      <article class="source">
-        <p class="role">Sumber Dalil</p>
-        <p class="arabic" lang="ar">التَّهْذِيبُ</p>
-        <h3>At-Tadzhib</h3>
-        <p>Sumber dalil-dalil yang menyertai tiap pembahasan, supaya setiap hukum yang disampaikan jelas sandarannya.</p>
-      </article>
-    </div>
-  </section>
-</main>
+</div>
 
 <footer>
   <div class="wrap">
     <b>Babanya_Hiziy</b>
-    <p>Perpustakaan Video Animasi Dakwah. Kajian fiqih dan adab anak dalam bentuk video animasi pendek, tersusun per kategori dan ditonton melalui YouTube Al Anshar TV. Semoga bermanfaat dan menjadi amal jariyah. — <b>@Babanya_Hiziy</b></p>
+    <p>Perpustakaan Video Animasi Dakwah melalui YouTube Al Anshar TV. Semoga bermanfaat dan menjadi amal jariyah. — <b>@Babanya_Hiziy</b></p>
   </div>
 </footer>
 
+<nav class="bottom" aria-label="Navigasi bawah">
+  <a href="#beranda" class="active">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+    Beranda</a>
+  <a href="#katalog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    Katalog</a>
+  <a href="#terbaru">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5Z"/></svg>
+    Terbaru</a>
+  <a href="#tentang">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+    Tentang</a>
+</nav>
+
 <script>
-var EPISODES=[
- {id:"fq01",artikel:"artikel/ep01-macam-macam-air.html",badge:"EPISODE 01",title:"Macam-Macam Air",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",
-  desc:"Tujuh macam air yang sah dipakai untuk bersuci, dari air hujan sampai air laut.",scene:"rain",
-  keywords:"air hujan laut sungai sumur mata air salju embun thaharah",
-  url:"https://youtube.com/shorts/R9MeDB8h6d8"},
- {id:"fq02",artikel:"artikel/ep02-empat-pembagian-air.html",badge:"EPISODE 02",title:"Empat Pembagian Air",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",
-  desc:"Air dibagi menjadi empat macam. Dibahas juga ukuran dua qullah, kurang lebih 190 liter.",scene:"sun",
-  keywords:"air suci mensucikan makruh najis dua qullah 190 liter thaharah",
-  url:"https://youtube.com/shorts/AWbnZ_PUB5U"},
- {id:"fq03",artikel:"artikel/ep03-juludul-mayitah.html",badge:"EPISODE 03",title:"Kulit Bangkai (Juludul Mayitah)",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",
-  desc:"Kulit bangkai menjadi suci setelah disamak, kecuali kulit anjing, babi, dan turunannya.",scene:"leather",
-  keywords:"kulit bangkai juludul mayitah samak disamak anjing babi tulang rambut",
-  url:"https://www.youtube.com/shorts/4WZTzMwEqUs"},
- {id:"fq04",artikel:"artikel/ep04-bejana-emas-perak.html",badge:"EPISODE 04",title:"Bejana Emas dan Perak",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",
-  desc:"Tidak boleh memakai bejana emas dan perak; bejana selain keduanya boleh dipakai.",scene:"vessel",
-  keywords:"bejana piring gelas sendok emas perak makan minum",
-  url:"https://youtube.com/shorts/GvD6ICHAQjA"},
- {id:"fq05",artikel:"artikel/ep05-siwak.html",badge:"EPISODE 05",title:"Siwak",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",
-  desc:"Keutamaan bersiwak, tiga waktu yang paling kuat dianjurkan, dan hukumnya bagi orang yang berpuasa.",scene:"siwak",
-  keywords:"siwak bersugi kayu sugi arak bangun tidur shalat puasa mulut",
-  url:"https://www.youtube.com/shorts/yEt_WBFiulE"},
- {id:"fq06",artikel:"artikel/ep06-fardhu-wudhu.html",badge:"EPISODE 06",title:"Fardhu Wudhu",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",
-  desc:"Enam fardhu wudhu dari Matan Abi Syuja' beserta dalil QS. Al-Maidah ayat 6.",scene:"wudhu",
-  keywords:"wudhu fardhu rukun niat membasuh wajah tangan siku kepala kaki mata kaki tertib",
-  url:"https://youtube.com/shorts/nAA7ch7N7Yo"},
- {id:"fq07",badge:"EPISODE 07",title:"Sunnah Wudhu",field:"Fiqih",path:"Fiqih · Fathul Qarib · Thaharah",isNew:true,
-  desc:"Sepuluh sunnah wudhu dari Matan Abi Syuja' beserta dalil peragaan wudhu Nabi (HR. Bukhari 183 dan Muslim 235).",scene:"wudhu",
-  keywords:"wudhu sunnah tasmiyah bismillah membasuh telapak tangan madhmadhah istinsyaq mengusap kepala telinga takhlil jenggot jari kanan tiga kali muwalah",
-  url:"https://youtube.com/shorts/_hSgOiDzBho"},
- {id:"adab01",artikel:"artikel/adab-seri-1-bismillah-sebelum-makan.html",badge:"SERI 1",title:"Sebelum Makan Baca Bismillah Dulu ya",field:"Adab Anak Muslim",path:"Adab Anak Muslim · Seri 1",
-  desc:"Yuk, biasakan membaca bismillah sebelum makan, lalu makan dan minum dengan tangan kanan.",scene:"adab",
-  keywords:"adab anak muslim bismillah sebelum makan doa makan minum tangan kanan serial anak",
-  url:"https://youtube.com/shorts/Y8rVjvuGW10"},
- {id:"tausiyah01",badge:"TAUSIYAH HATI",title:"Sholat Terasa Berat? Cara Bangkit Saat Iman Futur",field:"Tausiyah Hati",path:"Tausiyah Hati · Muhasabah",
-  desc:"Pengingat hati saat iman futur dan ibadah terasa berat, agar pelan-pelan bangkit dan tetap istiqomah.",scene:"sun",
-  keywords:"tausiyah hati futur iman futur istiqomah istiqamah sholat terasa berat solat muhasabah bangkit ibadah",
-  url:"https://youtube.com/shorts/Ab1cVaawnQY"}
+var VIDEOS=[
+ {badge:"EPISODE 01",title:"Macam-Macam Air",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",
+  desc:"Tujuh macam air yang sah dipakai untuk bersuci, dari air hujan sampai air laut.",
+  kw:"air hujan laut sungai sumur mata air salju embun thaharah",yt:"R9MeDB8h6d8",
+  artikel:"artikel/ep01-macam-macam-air.html"},
+ {badge:"EPISODE 02",title:"Empat Pembagian Air",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",
+  desc:"Air dibagi menjadi empat macam. Dibahas juga ukuran dua qullah, kurang lebih 190 liter.",
+  kw:"air suci mensucikan makruh najis dua qullah 190 liter thaharah",yt:"AWbnZ_PUB5U",
+  artikel:"artikel/ep02-empat-pembagian-air.html"},
+ {badge:"EPISODE 03",title:"Kulit Bangkai (Juludul Mayitah)",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",
+  desc:"Kulit bangkai menjadi suci setelah disamak, kecuali kulit anjing, babi, dan turunannya.",
+  kw:"kulit bangkai juludul mayitah samak disamak anjing babi tulang rambut",yt:"4WZTzMwEqUs",
+  artikel:"artikel/ep03-juludul-mayitah.html"},
+ {badge:"EPISODE 04",title:"Bejana Emas dan Perak",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",
+  desc:"Tidak boleh memakai bejana emas dan perak; bejana selain keduanya boleh dipakai.",
+  kw:"bejana piring gelas sendok emas perak makan minum",yt:"GvD6ICHAQjA",
+  artikel:"artikel/ep04-bejana-emas-perak.html"},
+ {badge:"EPISODE 05",title:"Siwak",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",
+  desc:"Keutamaan bersiwak, tiga waktu yang paling kuat dianjurkan, dan hukumnya bagi orang yang berpuasa.",
+  kw:"siwak bersugi kayu sugi arak bangun tidur shalat puasa mulut",yt:"yEt_WBFiulE",
+  artikel:"artikel/ep05-siwak.html"},
+ {badge:"EPISODE 06",title:"Fardhu Wudhu",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",
+  desc:"Enam fardhu wudhu dari Matan Abi Syuja' beserta dalil QS. Al-Maidah ayat 6.",
+  kw:"wudhu fardhu rukun niat membasuh wajah tangan siku kepala kaki mata kaki tertib",yt:"nAA7ch7N7Yo",
+  artikel:"artikel/ep06-fardhu-wudhu.html"},
+ {badge:"EPISODE 07",title:"Sunnah Wudhu",field:"Fiqih",meta:"Fiqih · Fathul Qarib · Thaharah",isNew:true,
+  desc:"Sepuluh sunnah wudhu dari Matan Abi Syuja' beserta dalil peragaan wudhu Nabi (HR. Bukhari 183 dan Muslim 235).",
+  kw:"wudhu sunnah tasmiyah bismillah telapak tangan madhmadhah istinsyaq kepala telinga takhlil jenggot jari kanan tiga kali muwalah",
+  yt:"_hSgOiDzBho"},
+ {badge:"SERI 1",title:"Sebelum Makan Baca Bismillah Dulu ya",field:"Adab Anak Muslim",meta:"Adab Anak Muslim · Seri 1",
+  desc:"Yuk, biasakan membaca bismillah sebelum makan, lalu makan dan minum dengan tangan kanan.",
+  kw:"adab anak muslim bismillah sebelum makan doa makan minum tangan kanan serial anak",yt:"Y8rVjvuGW10",
+  artikel:"artikel/adab-seri-1-bismillah-sebelum-makan.html"},
+ {badge:"TAUSIYAH HATI",title:"Sholat Terasa Berat? Cara Bangkit Saat Iman Futur",field:"Tausiyah Hati",meta:"Tausiyah Hati · Muhasabah",
+  desc:"Pengingat hati saat iman futur dan ibadah terasa berat, agar pelan-pelan bangkit dan tetap istiqomah.",
+  kw:"tausiyah hati futur iman futur istiqomah istiqamah sholat terasa berat solat muhasabah bangkit ibadah",
+  yt:"Ab1cVaawnQY"}
 ];
 
-var SCENES={
- rain:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#0d3a52"/><ellipse cx="120" cy="58" rx="78" ry="30" fill="#dceef2"/><ellipse cx="196" cy="46" rx="62" ry="26" fill="#eef7f9"/><g stroke="#8fd4e8" stroke-width="4" stroke-linecap="round"><path d="M70 104 l-8 22"/><path d="M120 108 l-8 22"/><path d="M170 104 l-8 22"/><path d="M220 108 l-8 22"/></g><path d="M0 178 Q100 156 200 174 T400 170 V225 H0Z" fill="#0e7d8c"/><path d="M0 198 Q100 182 200 196 T400 194 V225 H0Z" fill="#0a5c66"/><g stroke="#cdeef2" stroke-width="3.5" fill="none" stroke-linecap="round"><path d="M36 206 q16-10 32 0 q16 10 32 0"/><path d="M262 210 q16-10 32 0 q16 10 32 0"/></g><circle cx="330" cy="52" r="24" fill="#f3dfae"/></svg>',
- sun:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#f2a541"/><circle cx="200" cy="96" r="40" fill="#fff3cf"/><circle cx="200" cy="96" r="58" fill="#fff3cf" opacity=".3"/><path d="M0 162 Q100 140 200 158 T400 154 V225 H0Z" fill="#0a6b66"/><path d="M0 188 Q100 170 200 186 T400 184 V225 H0Z" fill="#084c52"/><g stroke="#cdeef2" stroke-width="3.5" fill="none" stroke-linecap="round"><path d="M40 200 q16-10 32 0 q16 10 32 0"/><path d="M256 204 q16-10 32 0 q16 10 32 0"/></g><g fill="#07332b"><path d="M24 166 l15-38 15 38Z"/><path d="M346 168 l15-38 15 38Z"/></g></svg>',
- leather:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#123c33"/><circle cx="200" cy="112" r="66" fill="#0b5c43"/><circle cx="200" cy="112" r="66" fill="none" stroke="#e9c96a" stroke-width="2" stroke-dasharray="7 8"/><path d="M200 66 q26 30 26 52 a26 26 0 1 1-52 0 q0-22 26-52Z" fill="#e9c96a" opacity=".9"/><g fill="#f3dfae" opacity=".8"><circle cx="66" cy="52" r="2.4"/><circle cx="336" cy="60" r="2.4"/><circle cx="90" cy="176" r="2"/><circle cx="322" cy="178" r="2"/></g></svg>',
- vessel:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#0a2438"/><circle cx="200" cy="104" r="78" fill="#f3dfae" opacity=".12"/><ellipse cx="158" cy="150" rx="92" ry="28" fill="#8a5a13"/><ellipse cx="158" cy="142" rx="92" ry="28" fill="#e9c96a"/><ellipse cx="158" cy="140" rx="62" ry="17" fill="#f7e3a1"/><path d="M258 58 h72 l-8 48 q-4 24-28 24 q-24 0-28-24Z" fill="#d7e3ea"/><path d="M266 68 h56 l-4 28 h-48Z" fill="#f4f8fa"/><rect x="288" y="130" width="12" height="34" fill="#b9cbd6"/><ellipse cx="294" cy="170" rx="38" ry="9" fill="#d7e3ea"/><g fill="#f3dfae"><path d="M66 48 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="M336 42 l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/></g><rect y="188" width="400" height="37" fill="#062033"/></svg>',
- siwak:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#0b5c66"/><circle cx="200" cy="112" r="82" fill="#f3dfae" opacity=".14"/><circle cx="200" cy="112" r="60" fill="#f3dfae" opacity=".12"/><g transform="rotate(28 200 112)"><rect x="182" y="34" width="36" height="164" rx="18" fill="#b5793c"/><rect x="190" y="42" width="8" height="148" rx="4" fill="#d59a58" opacity=".8"/><g stroke="#f0d7a8" stroke-width="5" stroke-linecap="round"><path d="M188 42 q-10-22-20-32"/><path d="M197 38 q-4-26-10-38"/><path d="M206 38 q3-27 1-40"/><path d="M215 42 q10-22 20-32"/></g></g><g fill="#f3dfae"><path d="M62 54 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="M330 150 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><circle cx="326" cy="52" r="4"/><circle cx="72" cy="168" r="4"/></g><path d="M0 202 Q100 186 200 200 T400 198 V225 H0Z" fill="#07332b" opacity=".55"/></svg>',
- wudhu:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#0d4a63"/><circle cx="204" cy="112" r="84" fill="#f3dfae" opacity=".14"/><circle cx="204" cy="112" r="62" fill="#f3dfae" opacity=".12"/><rect x="96" y="62" width="114" height="23" rx="11" fill="#d7e3ea"/><rect x="192" y="62" width="24" height="42" rx="8" fill="#c3d5df"/><rect x="185" y="98" width="38" height="13" rx="6" fill="#e9c96a"/><rect x="132" y="36" width="13" height="30" rx="5" fill="#c3d5df"/><rect x="100" y="27" width="76" height="15" rx="7" fill="#e9c96a"/><circle cx="100" cy="34" r="10" fill="#f3dfae"/><circle cx="176" cy="34" r="10" fill="#f3dfae"/><rect x="199" y="113" width="11" height="50" rx="5" fill="#8fd4e8" opacity=".92"/><path d="M180 128 q10 14 10 21 a10 10 0 1 1-20 0 q0-7 10-21Z" fill="#8fd4e8" opacity=".85"/><path d="M230 136 q9 13 9 19 a9 9 0 1 1-18 0 q0-6 9-19Z" fill="#8fd4e8" opacity=".7"/><ellipse cx="204" cy="172" rx="98" ry="17" fill="#dceef2"/><ellipse cx="204" cy="170" rx="72" ry="11" fill="#7fd4c1"/><path d="M114 179 Q204 206 294 179 L278 205 Q204 221 130 205Z" fill="#0a5c66"/><g fill="#f3dfae"><path d="M56 52 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="M332 58 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><circle cx="336" cy="150" r="4"/><circle cx="62" cy="160" r="4"/></g></svg>',
- adab:'<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect width="400" height="225" fill="#dff2ff"/><circle cx="342" cy="42" r="27" fill="#f7d774"/><circle cx="342" cy="42" r="42" fill="#f7d774" opacity=".25"/><path d="M0 168 Q100 140 200 164 T400 158 V225 H0Z" fill="#bfe6c8"/><rect x="48" y="72" width="74" height="96" rx="20" fill="#f6c945" stroke="#d99a25" stroke-width="4"/><path d="M63 72 q22-28 44 0Z" fill="#17211d"/><path d="M60 106 h50 M60 132 h50" stroke="#d99a25" stroke-width="3.5" stroke-linecap="round" opacity=".65"/><rect x="69" y="142" width="32" height="13" rx="6" fill="#fff8df"/><rect y="168" width="400" height="57" fill="#b5793c"/><rect y="168" width="400" height="13" fill="#d59a58"/><ellipse cx="214" cy="174" rx="82" ry="23" fill="#ffffff"/><ellipse cx="214" cy="171" rx="58" ry="15" fill="#ffe9a8"/><circle cx="190" cy="169" r="11" fill="#f2a541"/><circle cx="218" cy="166" r="13" fill="#fff8df"/><circle cx="244" cy="170" r="10" fill="#8fce62"/><path d="M310 112 h50 l-6 62 h-38Z" fill="#ffffff" opacity=".72"/><path d="M314 134 h42 l-3 36 h-36Z" fill="#8fd4e8"/><path d="M340 112 q15-29 36-38" stroke="#e86a92" stroke-width="8" fill="none" stroke-linecap="round"/><g stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"><path d="M190 140 q-10-15 0-29 q10-13 0-27"/><path d="M226 140 q-10-15 0-29 q10-13 0-27"/></g><g fill="#e9b949"><path d="M36 42 l4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/><path d="M270 58 l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/><circle cx="150" cy="46" r="4"/></g></svg>'
-};
-
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
-function epCard(ep){
-  return '<article class="ep-card"><div class="ep-thumb">'+SCENES[ep.scene]+
-    '<span class="ep-badge">'+esc(ep.badge)+'</span>'+(ep.isNew?'<span class="ep-new">Terbaru</span>':'')+
-    '<span class="play-dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5Z"/></svg></span>'+
-    '</div><div class="ep-body"><p class="ep-meta">'+esc(ep.path)+'</p><h3>'+esc(ep.title)+'</h3><p>'+esc(ep.desc)+'</p>'+
-    '<div class="ep-foot"><span class="status ready">Sudah tayang</span>'+
-    '<a class="watch-btn" href="'+ep.url+'" target="_blank" rel="noopener noreferrer" aria-label="Tonton '+esc(ep.title)+' di YouTube">▶ YouTube</a>'+
-    (ep.artikel?'<a class="watch-btn" href="'+ep.artikel+'" aria-label="Baca artikel '+esc(ep.title)+'">📖 Baca Artikel</a>':'')+
+function card(v){
+  return '<article class="card"><div class="thumb">'+
+    '<img src="https://i.ytimg.com/vi/'+v.yt+'/hqdefault.jpg" alt="" loading="lazy" decoding="async">'+
+    '<span class="badge">'+esc(v.badge)+'</span>'+(v.isNew?'<span class="new">Terbaru</span>':'')+
+    '</div><div class="body"><p class="meta">'+esc(v.meta)+'</p><h3>'+esc(v.title)+'</h3>'+
+    '<p class="desc">'+esc(v.desc)+'</p><div class="foot">'+
+    '<a class="btn btn-green" href="https://youtube.com/shorts/'+v.yt+'" target="_blank" rel="noopener noreferrer" aria-label="Tonton '+esc(v.title)+' di YouTube">▶ YouTube</a>'+
+    (v.artikel?'<a class="btn btn-soft" href="'+v.artikel+'" aria-label="Baca artikel '+esc(v.title)+'">Baca Artikel</a>':'')+
     '</div></div></article>';
 }
 
-/* Search + filter */
-var activeFilter="semua";
-var grid=document.getElementById("episodeGrid"),emptyBox=document.getElementById("episodeEmpty"),
-    listTitle=document.getElementById("listTitle"),listCount=document.getElementById("listCount"),
-    searchInput=document.getElementById("searchInput"),searchNote=document.getElementById("searchNote");
-function renderList(){
-  var q=searchInput.value.trim().toLowerCase();
-  var items=EPISODES.filter(function(ep){
-    var okFilter=activeFilter==="semua"||ep.field===activeFilter;
-    var hay=(ep.title+" "+ep.field+" "+ep.path+" "+ep.desc+" "+ep.badge+" "+ep.keywords).toLowerCase();
-    return okFilter&&(!q||hay.indexOf(q)>-1);
+var active="semua";
+var grid=document.getElementById("grid"),empty=document.getElementById("empty"),
+    title=document.getElementById("listTitle"),count=document.getElementById("listCount"),
+    input=document.getElementById("searchInput"),note=document.getElementById("searchNote");
+
+function setFilter(f){
+  active=f;
+  document.querySelectorAll(".chip").forEach(function(c){
+    c.setAttribute("aria-pressed",c.getAttribute("data-filter")===f?"true":"false");
   });
-  grid.innerHTML=items.map(epCard).join("");
-  emptyBox.hidden=items.length>0;
-  listTitle.textContent=q?('Hasil pencarian: “'+searchInput.value.trim()+'”')
-    :(activeFilter==="semua"?"Daftar Video":"Video "+activeFilter);
-  listCount.textContent=items.length+" video sudah tayang";
-  searchNote.textContent=(q||activeFilter!=="semua")
-    ?"Sedang menyaring daftar. Tekan “Tampilkan Semua” untuk mengembalikan."
-    :"Menampilkan 9 video yang sudah tayang. Ketik kata kunci atau pilih kategori untuk menyaring.";
+  render();
 }
-searchInput.addEventListener("input",renderList);
-document.querySelectorAll(".chip").forEach(function(chip){
-  chip.addEventListener("click",function(){
-    activeFilter=chip.getAttribute("data-filter");
-    document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c===chip?"true":"false")});
-    renderList();
-  });
-});
-document.getElementById("clearSearch").addEventListener("click",function(){
-  searchInput.value="";activeFilter="semua";
-  document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-filter")==="semua"?"true":"false")});
-  renderList();
-});
-
-/* Folder explorer */
-var FOLDER_ICON='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8A2 2 0 0 1 21 9.5v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>';
-var VIEWS={
-  root:{crumbs:[["Perpustakaan",null]],title:"Pilih Kategori Kajian",
-    sub:"Tiga kategori sudah berjalan: Fiqih sebagai kajian utama, Adab Anak Muslim sebagai serial anak, dan Tausiyah Hati sebagai pengingat hati. Bidang lain rangkanya sudah disiapkan dan ditandai segera hadir, insyaAllah.",
-    folders:[
-      {go:"fiqih",icon:"⚖️",name:"Fiqih",desc:"Fokus utama. Di dalamnya ada kitab-kitab fiqih, dimulai dari Fathul Qarib.",foot:"1 seri berjalan · 7 episode"},
-      {go:"tausiyah",icon:"🤲",name:"Tausiyah Hati",desc:"Pengingat hati dan muhasabah berbasis kitab, untuk bangkit saat iman futur.",foot:"Sedang berjalan · 1 video sudah tayang"},
-      {go:"adab",icon:"🌼",name:"Adab Anak Muslim",desc:"Serial anak tersendiri, terpisah dari Fiqih. Satu adab dalam satu video pendek untuk anak.",foot:"Sedang berjalan · Seri 1 sudah tayang"},
-      {soon:true,icon:"🌙",name:"Aqidah",desc:"Kajian keyakinan berbasis kitab, akan dibuka menyusul setelah fondasi fiqih berjalan.",foot:"Segera hadir, insyaAllah"},
-      {soon:true,icon:"🤲",name:"Tazkiyatun Nafs",desc:"Penyucian jiwa dan pengingat hati berbasis kitab, akan dibuka menyusul.",foot:"Segera hadir, insyaAllah"},
-      {soon:true,icon:"📜",name:"Hadits",desc:"Kajian hadits akan dibuka setelah fondasi fiqih berjalan.",foot:"Segera hadir, insyaAllah"},
-      {soon:true,icon:"✍️",name:"Nahwu-Shorof",desc:"Ilmu alat bahasa Arab untuk membaca kitab.",foot:"Segera hadir, insyaAllah"},
-      {soon:true,icon:"📖",name:"Tafsir",desc:"Kajian tafsir Al-Qur'an.",foot:"Segera hadir, insyaAllah"},
-      {soon:true,icon:"🌿",name:"Nasihat Ulama",desc:"Petuah dan wasiat para ulama.",foot:"Segera hadir, insyaAllah"}
-    ]},
-  fiqih:{crumbs:[["Perpustakaan","root"],["Fiqih",null]],title:"Fiqih — Pilih Kitab",
-    sub:"Setiap kitab punya urutan pembahasannya sendiri. Kita mulai dari Fathul Qarib sampai khatam, baru lanjut ke kitab berikutnya.",
-    folders:[
-      {go:"fathul",icon:"📗",name:"Kitab Fathul Qarib",desc:"Seri “Ngaji Fathul Qarib + Dalilnya” — Matan Abi Syuja', syarah Fathul Qarib, dalil dari At-Tadzhib.",foot:"Sedang berjalan · 7 episode"},
-      {soon:true,icon:"📘",name:"Kitab Safinatun Najah",desc:"Kitab fiqih dasar berikutnya setelah Fathul Qarib.",foot:"Segera hadir, insyaAllah"}
-    ]},
-  fathul:{crumbs:[["Perpustakaan","root"],["Fiqih","fiqih"],["Fathul Qarib",null]],title:"Fathul Qarib — Pilih Pembahasan",
-    sub:"Pembahasan berjalan urut mengikuti kitab. Yang sedang dikerjakan sekarang: Kitab Thaharah.",
-    folders:[
-      {go:"thaharah",icon:"💧",name:"Kitab Thaharah",desc:"Bersuci: air, kulit bangkai, bejana emas dan perak, siwak, fardhu dan sunnah wudhu.",foot:"Episode 01–07 sudah tayang"},
-      {soon:true,icon:"🕌",name:"Kitab Shalat",desc:"Pembahasan shalat, dibuka setelah Thaharah selesai.",foot:"Segera hadir"},
-      {soon:true,icon:"🌾",name:"Kitab Zakat",desc:"Pembahasan zakat.",foot:"Segera hadir"},
-      {soon:true,icon:"🌙",name:"Kitab Puasa",desc:"Pembahasan puasa.",foot:"Segera hadir"},
-      {soon:true,icon:"🕋",name:"Kitab Haji",desc:"Pembahasan haji.",foot:"Segera hadir"}
-    ]},
-  thaharah:{crumbs:[["Perpustakaan","root"],["Fiqih","fiqih"],["Fathul Qarib","fathul"],["Thaharah",null]],
-    title:"Kitab Thaharah — Daftar Episode",
-    sub:"Tonton berurutan dari Episode 01 supaya pembahasannya nyambung.",
-    episodes:["fq01","fq02","fq03","fq04","fq05","fq06","fq07"]},
-  adab:{crumbs:[["Perpustakaan","root"],["Adab Anak Muslim",null]],
-    title:"Adab Anak Muslim — Daftar Seri",
-    sub:"Serial anak yang berdiri sendiri, terpisah dari seri Fiqih. Tonton mulai dari Seri 1, insyaAllah berlanjut satu adab dalam satu video.",
-    episodes:["adab01"]},
-  tausiyah:{crumbs:[["Perpustakaan","root"],["Tausiyah Hati",null]],
-    title:"Tausiyah Hati — Daftar Video",
-    sub:"Pengingat hati dan muhasabah berbasis kitab. Pelan tak apa, asal jangan berhenti.",
-    episodes:["tausiyah01"]}
-};
-var crumbsEl=document.getElementById("crumbs"),exTitle=document.getElementById("explorerTitle"),
-    exSub=document.getElementById("explorerSub"),exBody=document.getElementById("explorerBody");
-function renderView(key){
-  var v=VIEWS[key];
-  crumbsEl.innerHTML=v.crumbs.map(function(c,i){
-    var last=i===v.crumbs.length-1;
-    var btn='<button type="button" class="crumb'+(last?' current':'')+'" '+(last?'aria-current="page"':'data-go="'+c[1]+'"')+'>'+esc(c[0])+'</button>';
-    return (i?'<span class="crumb-sep">›</span>':'')+btn;
-  }).join("");
-  exTitle.textContent=v.title; exSub.textContent=v.sub;
-  if(v.folders){
-    exBody.innerHTML='<div class="folder-grid">'+v.folders.map(function(f){
-      if(f.soon)return '<div class="folder soon" aria-disabled="true"><span class="f-ico">'+f.icon+'</span><h3>'+esc(f.name)+'</h3><p>'+esc(f.desc)+'</p><div class="f-foot"><span>'+esc(f.foot)+'</span></div></div>';
-      return '<button type="button" class="folder" data-go="'+f.go+'"><span class="f-ico">'+f.icon+'</span><h3>'+esc(f.name)+'</h3><p>'+esc(f.desc)+'</p><div class="f-foot"><span>'+esc(f.foot)+'</span><span>Buka folder ›</span></div></button>';
-    }).join("")+'</div>';
-  }else{
-    var eps=v.episodes.map(function(id){return EPISODES.filter(function(e){return e.id===id})[0]});
-    exBody.innerHTML='<div class="grid eps">'+eps.map(epCard).join("")+'</div>';
-  }
-}
-document.addEventListener("click",function(e){
-  var go=e.target.closest("[data-go]");
-  if(go){renderView(go.getAttribute("data-go"));
-    document.getElementById("perpustakaan").scrollIntoView({behavior:"smooth",block:"start"});}
-});
-document.getElementById("gotoThaharah").addEventListener("click",function(){
-  renderView("thaharah");
-  document.getElementById("perpustakaan").scrollIntoView({behavior:"smooth",block:"start"});
-});
-
-renderList();
-renderView("root");
-</script>
-
-<script>
-(function(){
-var CITIES=[["Jakarta",-6.2088,106.8456,7],["Bandung",-6.9175,107.6191,7],["Semarang",-6.9667,110.4167,7],["Yogyakarta",-7.7956,110.3695,7],["Surabaya",-7.2575,112.7521,7],["Medan",3.5952,98.6722,7],["Palembang",-2.9761,104.7754,7],["Pontianak",-0.0263,109.3425,7],["Banjarmasin",-3.3186,114.5944,8],["Denpasar",-8.6705,115.2126,8],["Makassar",-5.1477,119.4327,8],["Jayapura",-2.5489,140.7017,9]];
-var cur={name:"Jakarta (standar Indonesia)",lat:CITIES[0][1],lng:CITIES[0][2],tz:7};
-var D=Math.PI/180;
-function fix(a,n){a%=n;return a<0?a+n:a}
-function julian(y,m,d){if(m<=2){y--;m+=12}var A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5}
-function sun(jd){var d=jd-2451545,g=fix(357.529+0.98560028*d,360),q=fix(280.459+0.98564736*d,360),L=fix(q+1.915*Math.sin(g*D)+0.020*Math.sin(2*g*D),360),e=23.439-0.00000036*d,RA=fix(Math.atan2(Math.cos(e*D)*Math.sin(L*D),Math.cos(L*D))/D,360)/15,decl=Math.asin(Math.sin(e*D)*Math.sin(L*D))/D,eqt=q/15-RA;if(eqt>12)eqt-=24;if(eqt<-12)eqt+=24;return{decl:decl,eqt:eqt}}
-function angleTime(jd,lat,angle,dir){var s=sun(jd),noon=12-s.eqt,cosH=(-Math.sin(angle*D)-Math.sin(s.decl*D)*Math.sin(lat*D))/(Math.cos(s.decl*D)*Math.cos(lat*D));cosH=Math.max(-1,Math.min(1,cosH));var H=Math.acos(cosH)/D/15;return noon+dir*H}
-function asrTime(jd,lat){var s=sun(jd),noon=12-s.eqt,alt=Math.atan(1/(1+Math.tan(Math.abs(lat-s.decl)*D)))/D,cosH=(Math.sin(alt*D)-Math.sin(s.decl*D)*Math.sin(lat*D))/(Math.cos(s.decl*D)*Math.cos(lat*D));cosH=Math.max(-1,Math.min(1,cosH));return noon+Math.acos(cosH)/D/15}
-function times(date,lat,lng,tz){var jd=julian(date.getFullYear(),date.getMonth()+1,date.getDate())-lng/360,adj=tz-lng/15;
- var t={Subuh:angleTime(jd,lat,20,-1),Dzuhur:12-sun(jd).eqt,Ashar:asrTime(jd,lat),Maghrib:angleTime(jd,lat,0.833,1),Isya:angleTime(jd,lat,18,1)};
- for(var k in t)t[k]+=adj;return t}
-function fmt(h){h=fix(h,24);var H=Math.floor(h),M=Math.round((h-H)*60);if(M===60){H=(H+1)%24;M=0}return String(H).padStart(2,"0")+":"+String(M).padStart(2,"0")}
-var sel=document.getElementById("prayerSelect");
-CITIES.forEach(function(c,i){var o=document.createElement("option");o.value=i;o.textContent=c[0];sel.appendChild(o)});
 function render(){
- var now=new Date(),local=new Date(now.getTime()+(cur.tz*60+now.getTimezoneOffset())*60000);
- var t=times(local,cur.lat,cur.lng,cur.tz),names=Object.keys(t),nowH=local.getHours()+local.getMinutes()/60+local.getSeconds()/3600;
- var next=null;for(var i=0;i<names.length;i++){if(t[names[i]]>nowH){next={name:names[i],at:t[names[i]],day:0};break}}
- if(!next){var tm=new Date(local);tm.setDate(tm.getDate()+1);next={name:"Subuh",at:times(tm,cur.lat,cur.lng,cur.tz).Subuh+24,day:1}}
- var diff=Math.max(0,Math.round((next.at-nowH)*3600)),hh=Math.floor(diff/3600),mm=Math.floor(diff%3600/60),ss=diff%60;
- document.getElementById("prayerCity").textContent=cur.name;
- document.getElementById("prayerDate").textContent=local.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
- document.getElementById("prayerNext").textContent=next.name+" "+fmt(next.at)+(next.day?" besok":"")+" • "+hh+" jam "+mm+" mnt "+ss+" dtk lagi";
- document.getElementById("prayerGrid").innerHTML=names.map(function(n){return '<div class="prayer-item'+(n===next.name&&!next.day?" active":"")+'"><span>'+n+'</span><b>'+fmt(t[n])+'</b></div>'}).join("");
+  var q=input.value.trim().toLowerCase();
+  var items=VIDEOS.filter(function(v){
+    var hay=(v.title+" "+v.field+" "+v.meta+" "+v.desc+" "+v.badge+" "+v.kw).toLowerCase();
+    return (active==="semua"||v.field===active)&&(!q||hay.indexOf(q)>-1);
+  });
+  grid.innerHTML=items.map(card).join("");
+  empty.hidden=items.length>0;
+  title.textContent=q?("Hasil: “"+input.value.trim()+"”"):(active==="semua"?"Semua Video":active);
+  count.textContent=items.length+" video";
+  note.textContent=(q||active!=="semua")
+    ?"Sedang menyaring katalog. Pilih “Semua” untuk mengembalikan."
+    :"Menampilkan 9 video yang sudah tayang.";
 }
-function nearest(lat,lng){var best=CITIES[0],bd=1e9;CITIES.forEach(function(c){var d=(c[1]-lat)*(c[1]-lat)+(c[2]-lng)*(c[2]-lng);if(d<bd){bd=d;best=c}});return best}
-function locate(){
- if(!navigator.geolocation)return;
- navigator.geolocation.getCurrentPosition(function(p){
-  var lat=p.coords.latitude,lng=p.coords.longitude,tz=-new Date().getTimezoneOffset()/60;
-  cur={name:"Lokasi Anda ("+lat.toFixed(2)+", "+lng.toFixed(2)+")",lat:lat,lng:lng,tz:tz};render();
-  fetch("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude="+lat+"&longitude="+lng+"&localityLanguage=id")
-   .then(function(r){return r.json()}).then(function(j){var city=j.city||j.locality||j.principalSubdivision;if(city){cur.name=city;render()}})
-   .catch(function(){cur.name="Dekat "+nearest(lat,lng)[0];render()});
- },function(){render()},{timeout:8000});
+input.addEventListener("input",render);
+document.querySelectorAll(".chip").forEach(function(c){
+  c.addEventListener("click",function(){setFilter(c.getAttribute("data-filter"))});
+});
+document.querySelectorAll("[data-jump]").forEach(function(a){
+  a.addEventListener("click",function(){setFilter(a.getAttribute("data-jump"))});
+});
+
+/* Mode terang / gelap: ikut perangkat dulu, pilihan pengunjung disimpan */
+var root=document.documentElement,toggle=document.getElementById("themeToggle"),
+    label=document.getElementById("themeLabel");
+function applyTheme(t){
+  root.setAttribute("data-theme",t);
+  toggle.setAttribute("aria-pressed",t==="dark"?"true":"false");
+  label.textContent=t==="dark"?"Terang":"Gelap";
+  try{localStorage.setItem("babanya-theme",t)}catch(e){}
 }
-sel.addEventListener("change",function(){var c=CITIES[+sel.value];cur={name:c[0],lat:c[1],lng:c[2],tz:c[3]};render()});
-document.getElementById("prayerLocate").addEventListener("click",locate);
-render();setInterval(render,1000);locate();
-window.__prayerTimes=times;
-})();
+var saved=null;
+try{saved=localStorage.getItem("babanya-theme")}catch(e){}
+applyTheme(saved||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+toggle.addEventListener("click",function(){
+  applyTheme(root.getAttribute("data-theme")==="dark"?"light":"dark");
+});
+
+render();
 </script>
 </body>
 </html>
